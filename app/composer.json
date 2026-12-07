@@ -29,7 +29,7 @@
         "symfony/property-access": "8.0.*",
         "symfony/property-info": "8.0.*",
         "symfony/redis-messenger": "8.0.*",
-        "symfony/runtime": "8.0.*",
+        "symfony/runtime": "8.2.*",
         "symfony/serializer": "8.0.*",
         "symfony/uid": "8.0.*",
         "symfony/validator": "8.0.*",
@@ -105,7 +105,7 @@
         "friendsofphp/php-cs-fixer": "^3.95",
         "phpstan/phpstan": "^2.2",
         "phpunit/phpunit": "^13.2",
-        "symfony/browser-kit": "8.0.*",
-        "symfony/css-selector": "8.0.*"
+        "symfony/browser-kit": "8.2.*",
+        "symfony/css-selector": "8.2.*"
     }
 }
